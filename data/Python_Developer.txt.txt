@@ -1,0 +1,4 @@
+Name: Rahul Sharma
+Role: Senior Python Developer
+Skills: Python, Django, Flask, AWS, Machine Learning, SQL, Pandas.
+Experience: 5 years building backend APIs and data pipelines using Python.

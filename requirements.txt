@@ -1,0 +1,7 @@
+fastmcp
+faiss-cpu
+google-generativeai
+python-dotenv
+numpy
+pypdf
+python-docx
